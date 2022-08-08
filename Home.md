@@ -33,3 +33,12 @@ Utilities:
 Qual a direção o container vai seguir
 
 `flex-direction: column` -> elementos ficam embaixo um do outro
+
+## Grid -> Grid Container
+`display: grid` -> fica um em baixo da outra
+`grid-template-columns: 100px 100px` -> duas colunas de 100px
+`grid-template-columns: 50% 50%` -> duas colunas ocupando 50% do espaço
+`grid-template-columns: 1fr 1fr 1fr` -> três colunas com valores iguais -> fr ajuda no valores quebrados.
+
+_`overflow: hidden;` -> quando queremos esconder elemento que for maior q o desejado_
+
